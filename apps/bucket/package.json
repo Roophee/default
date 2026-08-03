@@ -1,0 +1,10 @@
+{
+	"name": "bucket",
+	"private": true,
+	"scripts": {
+		"dev": "s3rver --address localhost --port ${S3_PORT:-4568} --directory ./data/s3rver --configure-bucket app-uploads"
+	},
+	"devDependencies": {
+		"s3rver": "^3.7.1"
+	}
+}
