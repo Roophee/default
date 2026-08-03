@@ -1,0 +1,17 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true
+  typeorm: true
+
+minimumReleaseAge: 0
+
+minimumReleaseAgeExclude:
+  - '@nestjs/*'
+  - '@nestjs/**'
+
+pnpm:
+  ignoredBuiltDependencies: []

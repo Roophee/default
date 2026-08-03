@@ -1,0 +1,23 @@
+{
+	"name": "monorepo-template",
+	"version": "1.0.0",
+	"description": "Monorepo template (NestJS + React + pnpm + turbo)",
+	"private": true,
+	"engines": {
+		"node": ">=24.0.0",
+		"pnpm": ">=11.0.0"
+	},
+	"scripts": {
+		"dev": "dotenv -- pnpm --parallel --filter './apps/**' --if-present dev",
+		"build": "pnpm -r build",
+		"lint": "pnpm -r lint",
+		"test": "pnpm -r test",
+		"clean": "pnpm -r exec rm -rf dist build node_modules .pnpm-store"
+	},
+	"devDependencies": {
+		"@types/node": "^25.9.3",
+		"dotenv-cli": "^11.0.0",
+		"turbo": "^2.9.18",
+		"typescript": "^6.0.3"
+	}
+}
